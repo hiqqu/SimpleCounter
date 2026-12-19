@@ -1,0 +1,39 @@
+.root {
+    -fx-background-color: #191a1c;
+}
+
+.label {
+    -fx-text-fill: white;
+}
+
+.label-big{
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.button {
+    -fx-background-color: #26282c;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #33353b;
+}
+
+.positive {
+    -fx-text-fill: green;
+}
+
+.negative {
+    -fx-text-fill: red;
+}
+
+.step-size {
+    -fx-background-color: #33353b;
+    -fx-text-fill: white;
+    -fx-alignment: center;
+}
