@@ -1,8 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" spacing="15" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.javafxcounter.CounterController">
+<VBox alignment="CENTER" spacing="15"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.javafxcounter.CounterController">
+
+    <Label fx:id="counterLabel" text="0" styleClass="label-big"/>
+
+    <HBox alignment="CENTER" spacing="15">
+        <Button text="-" onAction="#onMinusClick"/>
+        <Button text="Reset" onAction="#onResetClick"/>
+        <Button text="+" onAction="#onPlusClick"/>
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="15">
+        <Label text="Step Size:"/>
+        <TextField fx:id="stepSizeField" text="1" maxWidth="60" styleClass="step-size"/>
+    </HBox>
+
+    <Label fx:id="errorLabel" styleClass="negative"/>
 
 </VBox>
