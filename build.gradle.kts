@@ -27,11 +27,11 @@ tasks.withType<JavaCompile> {
 
 application {
     mainModule.set("com.example.javafxcounter")
-    mainClass.set("com.example.javafxcounter.HelloApplication")
+    mainClass.set("com.example.javafxcounter.CounterApp")
 }
 
 javafx {
-    version = "21.0.6"
+    version = "23.0.2"
     modules = listOf("javafx.controls", "javafx.fxml")
 }
 

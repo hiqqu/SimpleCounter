@@ -5,11 +5,15 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.ChoiceBox?>
+
 
 <VBox alignment="CENTER" spacing="15"
       xmlns="http://javafx.com/javafx"
       xmlns:fx="http://javafx.com/fxml"
-      fx:controller="com.example.javafxcounter.CounterController">
+      fx:controller="com.example.javafxcounter.CounterController"
+        fx:id="root">
+    <ChoiceBox fx:id="themeChoiceBox"/>
 
     <Label fx:id="counterLabel" text="0" styleClass="label-big"/>
 
